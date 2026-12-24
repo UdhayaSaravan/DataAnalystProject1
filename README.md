@@ -1,16 +1,28 @@
 # Employee Data Analytics Application
 
-A web-based data analytics application built using Python and Django that allows users to upload CSV datasets, analyze data, perform numerical calculations, and generate interactive user-selected visualizations through a user-friendly interface.
+A web-based data analytics application built using Python and Django that allows users to upload CSV datasets, analyze data, perform numerical calculations, and generate user-selected visualizations through a user-friendly interface.
+
+## Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Application-brightgreen?style=for-the-badge)](https://dataanalystproject1.onrender.com)
+
+**Live Application:** https://dataanalystproject1.onrender.com
+
+The application is successfully deployed on Render.
+
+> Note: The application is hosted on Render's free plan. Initial loading may take 50–60 seconds or longer due to server inactivity.
 
 ## Features
 
 ### CSV File Management
+
 - Upload employee datasets in CSV format.
 - Store uploaded files using Django FileSystemStorage.
 - Maintain the selected dataset using Django sessions.
 - Automatically retrieve dataset column names.
 
 ### Pandas - Data Analysis
+
 - Display the complete dataset.
 - View the first and last five records.
 - Identify the number of rows and columns.
@@ -18,12 +30,14 @@ A web-based data analytics application built using Python and Django that allows
 - Generate descriptive statistical summaries.
 
 ### NumPy - Numerical Operations
+
 - Convert numerical data into arrays.
 - Calculate sum and average.
 - Find maximum and minimum values.
 - Handle missing and non-numeric values during numerical conversion.
 
 ### Matplotlib - Data Visualization
+
 - Generate bar charts.
 - Generate line charts.
 - Generate pie charts.
@@ -31,10 +45,12 @@ A web-based data analytics application built using Python and Django that allows
 - Display generated charts as Base64-encoded images.
 
 ### User Interface
+
 - Responsive web design.
 - Dynamic dropdown menus.
 - Simple navigation between modules.
 - Tabular data and chart visualization.
+- Custom color theme.
 
 ## Technology Stack
 
@@ -48,7 +64,10 @@ A web-based data analytics application built using Python and Django that allows
 | HTML5 | Frontend structure |
 | CSS3 | Styling and responsive design |
 | SQLite | Django database and session management |
+| Gunicorn | Production WSGI server |
+| WhiteNoise | Static file management |
 | Git and GitHub | Version control |
+| Render | Cloud hosting and deployment |
 
 ## Project Structure
 
@@ -73,6 +92,7 @@ DataAnalystProject1/
 │   ├── static/
 │   │   └── style.css
 │   └── manage.py
+├── .python-version
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -117,8 +137,6 @@ pip install -r requirements.txt
 
 ### 5. Configure the Django secret key
 
-If the project uses an environment-based secret key:
-
 ```powershell
 $env:DJANGO_SECRET_KEY = python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
 ```
@@ -151,7 +169,7 @@ Example employee dataset:
 | 102 | Priya | HR | 25 | 45000 |
 | 103 | Arun | Finance | 28 | 55000 |
 
-The above dataset is illustrative. Users can upload their own CSV files for analysis.
+The above dataset is illustrative. Users can upload their own non-sensitive CSV files for analysis.
 
 ## Concepts Implemented
 
@@ -165,6 +183,20 @@ The above dataset is illustrative. Users can upload their own CSV files for anal
 - Data visualization
 - Base64 image encoding
 - Responsive frontend development
+- Environment-based configuration
+- Cloud deployment using Render
+
+## Deployment
+
+The application is deployed on Render using Gunicorn as the production WSGI server and WhiteNoise for serving static files.
+
+- Hosting Platform: Render
+- Runtime: Python 3
+- Web Server: Gunicorn
+- Static File Management: WhiteNoise
+- Version Control: GitHub
+
+The free hosting instance uses temporary local storage. Uploaded files and SQLite data may be lost when the service restarts.
 
 ## Future Enhancements
 
@@ -175,10 +207,11 @@ The above dataset is illustrative. Users can upload their own CSV files for anal
 - User authentication and personalized dashboards
 - Export analytical reports as PDF or Excel
 - Machine learning integration
+- Persistent cloud storage and PostgreSQL integration
 
 ## Learning Outcomes
 
-This project demonstrates the practical integration of Python data analytics libraries with Django web development. It strengthened my understanding of backend development, dataset processing, numerical analysis, data visualization, and frontend-backend communication.
+This project demonstrates the practical integration of Python data analytics libraries with Django web development. It strengthened my understanding of backend development, dataset processing, numerical analysis, data visualization, frontend-backend communication, version control, and cloud deployment.
 
 ## Author
 
@@ -186,4 +219,6 @@ This project demonstrates the practical integration of Python data analytics lib
 
 IT Graduate | Aspiring Software Developer and Data Analyst
 
-GitHub: https://github.com/UdhayaSaravan
+- GitHub: https://github.com/UdhayaSaravan
+- Source Code: https://github.com/UdhayaSaravan/DataAnalystProject1
+- Live Application: https://dataanalystproject1.onrender.com
